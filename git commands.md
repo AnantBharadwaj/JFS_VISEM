@@ -17,9 +17,9 @@ https://github.com/AnantBharadwaj/JFS\_VISEM
 
 
 
-5\. got push origin master
+5. got push origin master
 
-6\. you can check in remote repository
+6. you can check in remote repository
 
 
 
