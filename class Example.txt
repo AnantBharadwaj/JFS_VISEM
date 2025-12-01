@@ -2,9 +2,9 @@ class Example
 {
 	public static void main(String args[])
 		{
-			System.out.println("Welcome to JFS1");
+			System.out.println("Welcome to SB2 Batch");
 		}
 		{
-			System.out.println("Welcome to JFS2");
+			System.out.println("Day1: Practice git");
 		}
 }
